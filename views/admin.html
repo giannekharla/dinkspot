@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DinkSpot Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="admin">
+  <aside class="side" id="side">
+    <a class="brand" href="#/dashboard">
+      <svg class="ball" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#d5e93c" stroke="#1f5c43" stroke-width="2"/><g fill="#1f5c43"><circle cx="13" cy="14" r="2.4"/><circle cx="22" cy="11" r="2.4"/><circle cx="28" cy="18" r="2.4"/><circle cx="24" cy="27" r="2.4"/><circle cx="14" cy="26" r="2.4"/><circle cx="20" cy="19" r="2.4"/></g></svg>
+      <span><b>DinkSpot</b><small>Admin and staff</small></span>
+    </a>
+    <nav id="nav" aria-label="Admin">
+      <a href="#/dashboard" data-r="dashboard">Dashboard</a>
+      <a href="#/courts" data-r="courts">Court Occupancy</a>
+      <a href="#/queue" data-r="queue">Queue Control</a>
+      <a href="#/reservations" data-r="reservations">Reservation Management<span class="navbadge hidden" id="navBadge">0</span></a>
+      <a href="#/payments" data-r="payments">Payment Methods</a>
+      <a href="#/users" data-r="users">User Accounts</a>
+      <a href="#/pricing" data-r="pricing">Scheduling &amp; Pricing</a>
+      <a href="#/reports" data-r="reports">Reports &amp; Records</a>
+      <a href="#/logs" data-r="logs">Activity Log</a>
+      <a href="#/settings" data-r="settings">Settings</a>
+    </nav>
+  </aside>
+  <div>
+    <header class="admin-top">
+      <div class="row"><button class="btn ghost sm menu-btn" data-act="menu" type="button">Menu</button><span class="muted" id="crumb">Operations / Dashboard</span></div>
+      <div class="row" style="flex-wrap:nowrap">
+        <button class="alertbtn" id="alertBtn" data-act="alerts" type="button">0 alerts</button>
+        <div class="usermenu" id="userMenu">
+          <button type="button" data-act="usermenu" aria-haspopup="true" aria-expanded="false" id="userBtn">
+            <span id="whoAvatar"></span><span class="nm" id="whoName"></span><span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="menu-pop hidden" id="userPop" role="menu">
+            <div class="who-line"><b id="popName"></b><div class="muted small">Admin / staff</div></div>
+            <hr>
+            <a href="#/settings" role="menuitem" data-act="menuclose">Profile</a>
+            <button type="button" role="menuitem" data-act="logout">Log out</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="admin-main" id="view" aria-live="polite"></main>
+  </div>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

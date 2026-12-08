@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in | DinkSpot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="auth">
+<aside class="auth-art">
+  <a class="brand" href="/"><svg class="ball" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#d5e93c" stroke="#fff" stroke-width="2"/><g fill="#1f5c43"><circle cx="13" cy="14" r="2.4"/><circle cx="22" cy="11" r="2.4"/><circle cx="28" cy="18" r="2.4"/><circle cx="24" cy="27" r="2.4"/><circle cx="14" cy="26" r="2.4"/><circle cx="20" cy="19" r="2.4"/></g></svg><span><b>DinkSpot</b><small>Indoor pickleball</small></span></a>
+  <div>
+    <h2>Your court is waiting.</h2>
+    <p>Reserve a court ahead, pay online, and show up ready to play.</p>
+  </div>
+</aside>
+<main class="auth-form">
+  <form id="form" novalidate class="stack">
+    <div>
+      <h1>Welcome back</h1>
+      <p class="muted">Enter your login details to continue.</p>
+    </div>
+    <div id="notice" class="note good hidden" role="status"></div>
+    <div id="error" class="form-error hidden" role="alert"></div>
+    <div id="reactivate" class="hidden"><button class="btn ghost block" type="button" id="reactivateBtn">Reactivate my account</button></div>
+    <label class="field"><span>Username or email</span><input name="username" autocomplete="username" required autofocus></label>
+    <label class="field"><span>Password</span><input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn block" type="submit">Log in</button>
+    <p class="muted small right">Don't have an account? <a href="/register">Register</a></p>
+  </form>
+</main>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>
